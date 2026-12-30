@@ -148,6 +148,11 @@
 <br><sub><b>Dart</b></sub>
 </td>
 
+<td align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" />
+<br><sub><b>Dart</b></sub>
+</td>
+
 </tr>
 </table>
 
