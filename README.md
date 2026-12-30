@@ -150,7 +150,7 @@
 
 <td align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" />
-<br><sub><b>Dart</b></sub>
+<br><sub><b>React Native</b></sub>
 </td>
 
 </tr>
@@ -172,7 +172,7 @@
 </td>
 
 <td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
 <br><sub><b>AWS</b></sub>
 </td>
 
